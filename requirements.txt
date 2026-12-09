@@ -1,0 +1,9 @@
+nnunetv2==2.8.1
+monai==1.6.2
+nibabel==5.5.0
+SimpleITK==2.5.8
+numpy<2.4
+scipy>=1.15,<1.18
+matplotlib
+threadpoolctl
+scikit-learn
