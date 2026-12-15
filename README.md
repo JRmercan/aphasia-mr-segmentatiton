@@ -6,7 +6,7 @@ ATLAS v2.0 T1 MR ile nnU-Net segmentasyonu, ARC’ye uyarlama, uzman lezyon hari
 
 Projenin koduna veya sonuçlarına bir çalışmada yer verirken aşağıdaki atıfı kullanın.
 
-> Tarsus Üniversitesi EHR-LAB Grup 1 (GitHub: @JRmercan). *Afazi ve beyin MR’ında lezyon analizi*. 2026.
+> Hikmet Mercan ve Tarsus Üniversitesi EHR-LAB Grup 1. *Afazi ve beyin MR’ında lezyon analizi*. 2026.
 
 ## Ortam
 
