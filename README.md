@@ -2,6 +2,12 @@
 
 ATLAS v2.0 T1 MR ile nnU-Net segmentasyonu, ARC’ye uyarlama, uzman lezyon haritalarından WAB-R AQ tahmini ve Grad-CAM.
 
+## Atıf
+
+Projenin koduna veya sonuçlarına bir çalışmada yer verirken aşağıdaki atıfı kullanın.
+
+> Tarsus Üniversitesi EHR-LAB Grup 1 (GitHub: @JRmercan). *Afazi ve beyin MR’ında lezyon analizi*. 2026.
+
 ## Ortam
 
 Windows, Python 3.11, NVIDIA CUDA GPU ve karşılaştırma için MATLAB R2025b Image Processing Toolbox kullanıldı.
