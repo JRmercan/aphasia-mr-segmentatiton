@@ -2,11 +2,13 @@
 
 ATLAS v2.0 T1 MR ile nnU-Net segmentasyonu, ARC’ye uyarlama, uzman lezyon haritalarından WAB-R AQ tahmini ve Grad-CAM.
 
-## Atıf
+## Atıf ve kullanım izni
 
 Projenin koduna veya sonuçlarına bir çalışmada yer verirken aşağıdaki atıfı kullanın.
 
 > Hikmet Mercan ve Tarsus Üniversitesi EHR-LAB Grup 1. *Afazi ve beyin MR’ında lezyon analizi*. 2026.
+
+Projenin özgün kodu, raporu ve görselleri üzerindeki haklar saklıdır. Yeniden yayımlama, dağıtma veya uyarlama izni talepleri için proje ekibiyle iletişime geçin. Üçüncü taraf veri ve yazılımları kendi kullanım koşullarına tabidir.
 
 ## Ortam
 
